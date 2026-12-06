@@ -1,0 +1,43 @@
+slug,name,vendor,origin,license,architecture,context_window,input_usd_1m,cached_input_usd_1m,output_usd_1m,overall_score,coding_score,reasoning_score,chinese_score,value_index,total_params_b,active_params_b,vram_q4_gb,vram_q8_gb,vram_fp16_gb,url_en
+claude-fable-5-2,Claude Fable 5.2,Anthropic,US,Proprietary,Proprietary,1M,8,0.4,40,9.7,9.9,9.8,9.6,2.33,,,,,,https://aitoolcn.com/en/models/claude-fable-5-2
+gemini-4-carbon,Gemini 4 Carbon,Google DeepMind,US,Proprietary,Proprietary,1M,4,0.15,20,9.6,9.6,9.7,9.1,2.89,,,,,,https://aitoolcn.com/en/models/gemini-4-carbon
+gpt-5-5,GPT-5.5,OpenAI,US,Proprietary,Proprietary,400K 级公开模型条目；GPT-5.5 以官方模型页和系统卡为准,5,0.5,20,9.6,9.7,9.8,9.2,2.8,,,,,,https://aitoolcn.com/en/models/gpt-5-5
+gpt-6-2-astra,GPT-6.2 Astra,OpenAI,US,Proprietary,Proprietary,1.05M,8,0.4,40,9.6,9.7,9.8,9.2,2.3,,,,,,https://aitoolcn.com/en/models/gpt-6-2-astra
+deepseek-v4-1,DeepSeek V4.1,DeepSeek,CN,MIT,MoE,1M,0.55,0.07,2.19,9.5,9.6,9.7,9.7,6.07,685,37,385,720,1380,https://aitoolcn.com/en/models/deepseek-v4-1
+minimax-m4,MiniMax M4,MiniMax,CN,Proprietary (Weights Announced),MoE,1M,0.8,0.05,3.1,9.5,9.6,9.6,9.5,5.41,,,,,,https://aitoolcn.com/en/models/minimax-m4
+glm-5-4,GLM-5.4,Z.ai / 智谱,CN,Proprietary,MoE,1M,1.2,0.12,4,9.5,9.7,9.5,9.6,4.84,,,,,,https://aitoolcn.com/en/models/glm-5-4
+qwen4-max,Qwen4-Max,Alibaba / Qwen,CN,Proprietary,MoE,1M,1.5,0.15,4.5,9.5,9.5,9.6,9.7,4.55,,,,,,https://aitoolcn.com/en/models/qwen4-max
+kimi-k3-1-pro,Kimi K3.1 Pro,Moonshot AI (Kimi) AI,CN,Proprietary,MoE,1M,2,0.2,10,9.5,9.7,9.6,9.8,3.68,,,,,,https://aitoolcn.com/en/models/kimi-k3-1-pro
+kimi-k3-1-thinking,Kimi K3.1 Thinking,Moonshot AI (Kimi),CN,Proprietary,MoE,1M,2.5,0.25,12,9.5,9.5,9.6,9.7,3.42,,,,,,https://aitoolcn.com/en/models/kimi-k3-1-thinking
+gemini-4-neon,Gemini 4 Neon,Google DeepMind,US,Proprietary,Proprietary,1M,3,0.15,15,9.5,9.6,9.5,9,3.17,,,,,,https://aitoolcn.com/en/models/gemini-4-neon
+claude-opus-5-5,Claude Opus 5.5,Anthropic,US,Proprietary,Proprietary,1M,4,0.2,20,9.5,9.8,9.7,9.5,2.86,,,,,,https://aitoolcn.com/en/models/claude-opus-5-5
+gpt-5,GPT-5,OpenAI,US,Proprietary,Proprietary,256K,12,1.2,36,9.5,9.6,9.8,9.2,2.2,,,,,,https://aitoolcn.com/en/models/gpt-5
+doubao-seed-2-0-pro,豆包 Seed 2.0 Pro,ByteDance / Volcengine,CN,Proprietary,MoE,1M,0.45,0.05,1.6,9.4,9.2,9.4,9.7,6.47,,,,,,https://aitoolcn.com/en/models/doubao-seed-2-0-pro
+claude-opus-4-8,Claude Opus 4.8,Anthropic,US,Proprietary,Proprietary,1M,5,0.25,25,9.4,9.7,9.8,8.9,2.62,,,,,,https://aitoolcn.com/en/models/claude-opus-4-8
+deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,CN,MIT,MoE,1M,0.3,0.04,1.2,9.3,9.5,9.5,9.6,6.96,552,16,310,580,1120,https://aitoolcn.com/en/models/deepseek-v4-1-flash
+qwen4-72b,Qwen4-72B,Alibaba / Qwen,CN,Apache-2.0,Dense,1M,0.4,0.06,1.2,9.3,9.2,9.3,9.6,6.75,72,72,43,78,148,https://aitoolcn.com/en/models/qwen4-72b
+claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,US,Proprietary,Proprietary,1M,2,0.1,10,9.3,9.6,9.3,9.4,3.6,,,,,,https://aitoolcn.com/en/models/claude-sonnet-5-5
+gpt-6-2-sol,GPT-6.2 Sol,OpenAI,US,Proprietary,Proprietary,1.05M,2,0.1,10,9.3,9.4,9.3,9,3.6,,,,,,https://aitoolcn.com/en/models/gpt-6-2-sol
+qwen4-plus,Qwen4-Plus,Alibaba / Qwen,CN,Proprietary,MoE,1M,0.4,0.05,1.2,9.2,9.1,9.2,9.6,6.67,,,,,,https://aitoolcn.com/en/models/qwen4-plus
+grok-4-5,Grok 4.5,xAI,US,Proprietary,Proprietary,500K,2,0.2,6,9.2,9.4,9.3,8.7,3.96,,,,,,https://aitoolcn.com/en/models/grok-4-5
+hunyuan-turbos-2,腾讯混元 TurboS 2,Tencent Hunyuan,CN,Proprietary,MoE,512K,0.5,0.06,1.5,9.1,9,9.1,9.5,6.24,,,,,,https://aitoolcn.com/en/models/hunyuan-turbos-2
+kimi-k2-7-code,Kimi K2.7 Code,Moonshot AI,CN,Proprietary,MoE,256K,1.2,0.15,4.8,9.1,9.3,9.1,9.5,4.47,,,,,,https://aitoolcn.com/en/models/kimi-k2-7-code
+gemini-2-5-pro,Gemini 2.5 Pro,Google,US,Proprietary,Proprietary,1M,10,1,30,9.1,8.9,9.3,8.5,2.23,,,,,,https://aitoolcn.com/en/models/gemini-2-5-pro
+claude-opus-4-6,Claude Opus 4.6,Anthropic,US,Proprietary,Proprietary,200K,14,1.4,42,9.1,9.1,9.6,8.7,2.01,,,,,,https://aitoolcn.com/en/models/claude-opus-4-6
+qwen4-35b-a3b,Qwen4-35B-A3B,Alibaba / Qwen,CN,Apache-2.0,MoE,1M,0.12,0.03,0.36,9,8.8,8.9,9.4,8,35,3,21,37,72,https://aitoolcn.com/en/models/qwen4-35b-a3b
+gemma-4-31b,Gemma 4 31B,Google DeepMind,US,Apache-2.0,Dense,256K,0.15,0.04,0.45,9,9,9.1,8.5,7.8,31,31,19,34,64,https://aitoolcn.com/en/models/gemma-4-31b
+glm-5-2,GLM-5.2,Z.ai / 智谱,CN,Proprietary,MoE,1M,1,0.1,3.5,9,9.6,9.4,9.5,4.84,,,,,,https://aitoolcn.com/en/models/glm-5-2
+gemini-4-hydrogen,Gemini 4 Hydrogen,Google DeepMind,US,Proprietary,Proprietary,1.05M,1.5,0.075,7.5,9,9,8.9,8.8,3.88,,,,,,https://aitoolcn.com/en/models/gemini-4-hydrogen
+minimax-m3-1-flash,MiniMax M3.1 Flash,MiniMax,CN,Proprietary,MoE,1M,0.15,0.02,0.6,8.9,8.9,8.8,9.4,7.56,,,,,,https://aitoolcn.com/en/models/minimax-m3-1-flash
+mistral-large-3,Mistral Large 3,Mistral AI,EU,Proprietary,Proprietary,256K,2,0.2,6,8.9,9.1,9.1,8.3,3.83,,,,,,https://aitoolcn.com/en/models/mistral-large-3
+glm-5-4-air,GLM-5.4-Air,Z.ai (Zhipu),CN,Proprietary,MoE,1M,0.2,0.03,0.6,8.7,9,8.9,9.4,7.24,,,,,,https://aitoolcn.com/en/models/glm-5-4-air
+llama-4-maverick,Llama 4 Maverick,Meta,US,Llama 4 Community,MoE,1M,0.2,0.05,0.6,8.7,8.7,8.8,8.2,7.24,400,17,215,410,810,https://aitoolcn.com/en/models/llama-4-maverick
+qwen4-coder-32b,Qwen4-Coder-32B,Alibaba / Qwen,CN,Apache-2.0,Dense,256K,0.2,0.04,0.6,8.7,9.5,9,9.3,7.24,32,32,19.5,35,66,https://aitoolcn.com/en/models/qwen4-coder-32b
+glm-z1-32b,GLM-Z1-32B,Z.ai (Zhipu),CN,MIT,Dense,128K,0.14,0.03,0.4,8.6,9,9,9.5,7.54,32,32,19.5,35,66,https://aitoolcn.com/en/models/glm-z1-32b
+deepseek-r1,DeepSeek R1,DeepSeek,CN,MIT,MoE,128K,0.55,0.14,2.19,8.6,8.8,9.1,9.3,5.49,671,37,378,710,1350,https://aitoolcn.com/en/models/deepseek-r1
+grok-3,Grok 3,xAI,US,Proprietary,Proprietary,128K,8,0.8,24,8.6,8.6,8.9,8,2.26,,,,,,https://aitoolcn.com/en/models/grok-3
+llama-4-scout,Llama 4 Scout,Meta,US,Llama 4 Community,MoE,10M,0.1,0.03,0.3,8.3,8.4,8.4,7.9,7.52,109,17,62,116,222,https://aitoolcn.com/en/models/llama-4-scout
+kimi-k2,Kimi K2,Moonshot AI,CN,Modified MIT,MoE,200K,0.6,0.15,2.5,8.3,8.2,8.8,9.4,5.12,1000,32,540,1020,2000,https://aitoolcn.com/en/models/kimi-k2
+gemma-4-9b,Gemma 4 9B,Google DeepMind,US,Apache-2.0,Dense,128K,0.05,0.01,0.15,8.1,8.1,8.2,7.9,7.69,9,9,6,10.5,19,https://aitoolcn.com/en/models/gemma-4-9b
+codestral-2605,Codestral 26.05,Mistral AI,EU,Proprietary,Proprietary,256K,0.3,0.05,0.9,8.1,9.3,8.5,8.1,6.27,,,,,,https://aitoolcn.com/en/models/codestral-2605
+doubao-1-5-lite,豆包 1.5 Lite,ByteDance / Volcengine,CN,Proprietary,MoE,128K,0.05,0.01,0.15,7.9,7.9,8.1,9,7.5,,,,,,https://aitoolcn.com/en/models/doubao-1-5-lite
