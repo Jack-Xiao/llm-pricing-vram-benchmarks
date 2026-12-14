@@ -2,7 +2,7 @@
 
 [**English**](./README.md) | [**简体中文**](./README.zh-CN.md) | [**Live Interactive Leaderboard**](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**GPU & Mac VRAM Calculator**](https://aitoolcn.com/en/calculators/local-llm-vram?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**API Cost & 80/20 Router Calculator**](https://aitoolcn.com/en/calculators/api-cost?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
 
-An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **42 frontier and open-weight LLMs** across US, Chinese, and European labs—including **real prompt cache read prices**, **hidden long-context surcharges (>272K)**, and **exact local self-hosting VRAM footprints (Weights + KV Cache)** for `Qwen4-35B-A3B`, `Qwen4-72B`, `Qwen4-Coder-32B`, `DeepSeek V4.1`, `MiniMax M4`, `Kimi K3.1`, `GLM-5.4`, `Gemma 4`, `Llama 4`, `GPT-6.2`, `Claude 5.5`, and `Gemini 4`.
+An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **44 frontier and open-weight LLMs** across US, Chinese, and European labs—including **real prompt cache read prices**, **hidden long-context surcharges (>272K)**, and **exact local self-hosting VRAM footprints (Weights + KV Cache)** for `Qwen4-35B-A3B`, `Qwen4-72B`, `Qwen4-Coder-32B`, `DeepSeek V4.1`, `MiniMax M4`, `Kimi K3.1`, `GLM-5.4`, `Gemma 4`, `Llama 4`, `GPT-6.2`, `Claude 5.5`, and `Gemini 4`.
 
 ---
 
@@ -10,7 +10,7 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **42 frontier
 
 - **[Open-Weight LLM GPU & Apple Silicon VRAM Calculator](https://aitoolcn.com/en/calculators/local-llm-vram?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Test RTX 4060 Ti / 4090 / 5090, Mac M4 16GB–128GB, or H100 clusters across `Q4_K_M`, `Q8/FP8`, and `BF16` with live KV cache scaling and estimated `tok/s`.
 - **[LLM API Real Monthly Bill & 80/20 Hybrid Routing Calculator](https://aitoolcn.com/en/calculators/api-cost?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Simulate daily calls, input/output tokens, prompt cache hit %, and OpenAI `>272K` 2× surcharges.
-- **[Live 42-Model Capability vs. Price Value Leaderboard](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Sortable by Coding, Reasoning, Chinese Mastery, API Cost, and Value Index (embeddable via `<iframe>`).
+- **[Live 44-Model Capability vs. Price Value Leaderboard](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Sortable by Coding, Reasoning, Chinese Mastery, API Cost, and Value Index (embeddable via `<iframe>`).
 - **[Public JSON API Endpoint](https://aitoolcn.com/api/public/models)** — Live static CORS-enabled JSON feed.
 
 ---
@@ -38,41 +38,43 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **42 frontier
 
 ---
 
-## Part 2: Complete 42-Model API Pricing & Benchmark Table (USD per 1M Tokens)
+## Part 2: Complete 44-Model API Pricing & Benchmark Table (USD per 1M Tokens)
 
 | Model | Vendor | Origin | Context | Input ($/1M) | Cached In ($/1M) | Output ($/1M) | Overall | Coding | Reasoning | Billing Notes |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| [**GPT-6.3 Astra**](https://aitoolcn.com/en/models/gpt-6-3-astra?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 1.05M | $8.00 | **$0.40** | $40.00 | **9.7** | 9.8 | 9.9 | > 272K input triggers 2× surcharge |
 | [**Claude Fable 5.2**](https://aitoolcn.com/en/models/claude-fable-5-2?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $8.00 | **$0.40** | $40.00 | **9.7** | 9.9 | 9.8 | Flat 1M rate (no surcharge) |
-| [**Gemini 4 Carbon**](https://aitoolcn.com/en/models/gemini-4-carbon?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 1M | $4.00 | **$0.15** | $20.00 | **9.6** | 9.6 | 9.7 | Flat 1M rate (no surcharge) |
-| [**GPT-5.5**](https://aitoolcn.com/en/models/gpt-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 400K 级公开模型条目；GPT-5.5 以官方模型页和系统卡为准 | $5.00 | **$0.50** | $20.00 | **9.6** | 9.7 | 9.8 | Standard tier |
+| [**Gemini 4 Carbon**](https://aitoolcn.com/en/models/gemini-4-carbon?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 1M | $4.00 | **$0.20** | $20.00 | **9.6** | 9.6 | 9.7 | Flat 1M rate (no surcharge) |
+| [**GPT-5.5**](https://aitoolcn.com/en/models/gpt-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 400K | $5.00 | **$0.50** | $20.00 | **9.6** | 9.7 | 9.8 | Standard tier |
 | [**GPT-6.2 Astra**](https://aitoolcn.com/en/models/gpt-6-2-astra?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 1.05M | $8.00 | **$0.40** | $40.00 | **9.6** | 9.7 | 9.8 | > 272K input triggers 2× surcharge |
 | [**DeepSeek V4.1**](https://aitoolcn.com/en/models/deepseek-v4-1?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | DeepSeek | CN | 1M | $0.55 | **$0.07** | $2.19 | **9.5** | 9.6 | 9.7 | MIT self-hostable |
 | [**MiniMax M4**](https://aitoolcn.com/en/models/minimax-m4?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MiniMax | CN | 1M | $0.80 | **$0.05** | $3.10 | **9.5** | 9.6 | 9.6 | Flat 1M rate (no surcharge) |
-| [**GLM-5.4**](https://aitoolcn.com/en/models/glm-5-4?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Z.ai / 智谱 | CN | 1M | $1.20 | **$0.12** | $4.00 | **9.5** | 9.7 | 9.5 | Flat 1M rate (no surcharge) |
+| [**GLM-5.4**](https://aitoolcn.com/en/models/glm-5-4?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Z.ai (Zhipu) | CN | 1M | $1.20 | **$0.12** | $4.00 | **9.5** | 9.7 | 9.5 | Flat 1M rate (no surcharge) |
 | [**Qwen4-Max**](https://aitoolcn.com/en/models/qwen4-max?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 1M | $1.50 | **$0.15** | $4.50 | **9.5** | 9.5 | 9.6 | Flat 1M rate (no surcharge) |
-| [**Kimi K3.1 Pro**](https://aitoolcn.com/en/models/kimi-k3-1-pro?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Moonshot AI (Kimi) AI | CN | 1M | $2.00 | **$0.20** | $10.00 | **9.5** | 9.7 | 9.6 | Flat 1M rate (no surcharge) |
+| [**Kimi K3.1 Pro**](https://aitoolcn.com/en/models/kimi-k3-1-pro?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Moonshot AI (Kimi) | CN | 1M | $2.00 | **$0.20** | $10.00 | **9.5** | 9.7 | 9.6 | Flat 1M rate (no surcharge) |
 | [**Kimi K3.1 Thinking**](https://aitoolcn.com/en/models/kimi-k3-1-thinking?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Moonshot AI (Kimi) | CN | 1M | $2.50 | **$0.25** | $12.00 | **9.5** | 9.5 | 9.6 | Flat 1M rate (no surcharge) |
 | [**Gemini 4 Neon**](https://aitoolcn.com/en/models/gemini-4-neon?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 1M | $3.00 | **$0.15** | $15.00 | **9.5** | 9.6 | 9.5 | Flat 1M rate (no surcharge) |
 | [**Claude Opus 5.5**](https://aitoolcn.com/en/models/claude-opus-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $4.00 | **$0.20** | $20.00 | **9.5** | 9.8 | 9.7 | Flat 1M rate (no surcharge) |
 | [**GPT-5**](https://aitoolcn.com/en/models/gpt-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 256K | $12.00 | **$1.20** | $36.00 | **9.5** | 9.6 | 9.8 | Standard tier |
-| [**豆包 Seed 2.0 Pro**](https://aitoolcn.com/en/models/doubao-seed-2-0-pro?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | ByteDance / Volcengine | CN | 1M | $0.45 | **$0.05** | $1.60 | **9.4** | 9.2 | 9.4 | Flat 1M rate (no surcharge) |
+| [**DeepSeek V4.1 Flash**](https://aitoolcn.com/en/models/deepseek-v4-1-flash?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | DeepSeek | CN | 1M | $0.30 | **$0.006** | $1.20 | **9.4** | 9.6 | 9.5 | MIT self-hostable |
+| [**Doubao Seed 2.0 Pro**](https://aitoolcn.com/en/models/doubao-seed-2-0-pro?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | ByteDance / Volcengine | CN | 1M | $0.45 | **$0.05** | $1.60 | **9.4** | 9.2 | 9.4 | Flat 1M rate (no surcharge) |
 | [**Claude Opus 4.8**](https://aitoolcn.com/en/models/claude-opus-4-8?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $5.00 | **$0.25** | $25.00 | **9.4** | 9.7 | 9.8 | Flat 1M rate (no surcharge) |
-| [**DeepSeek V4.1 Flash**](https://aitoolcn.com/en/models/deepseek-v4-1-flash?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | DeepSeek | CN | 1M | $0.30 | **$0.04** | $1.20 | **9.3** | 9.5 | 9.5 | MIT self-hostable |
 | [**Qwen4-72B**](https://aitoolcn.com/en/models/qwen4-72b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 1M | $0.40 | **$0.06** | $1.20 | **9.3** | 9.2 | 9.3 | Apache-2.0 self-hostable |
-| [**Claude Sonnet 5.5**](https://aitoolcn.com/en/models/claude-sonnet-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $2.00 | **$0.10** | $10.00 | **9.3** | 9.6 | 9.3 | Flat 1M rate (no surcharge) |
 | [**GPT-6.2 Sol**](https://aitoolcn.com/en/models/gpt-6-2-sol?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 1.05M | $2.00 | **$0.10** | $10.00 | **9.3** | 9.4 | 9.3 | > 272K input triggers 2× surcharge |
+| [**Claude Sonnet 5.5**](https://aitoolcn.com/en/models/claude-sonnet-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $2.00 | **$0.10** | $10.00 | **9.3** | 9.6 | 9.3 | Flat 1M rate (no surcharge) |
 | [**Qwen4-Plus**](https://aitoolcn.com/en/models/qwen4-plus?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 1M | $0.40 | **$0.05** | $1.20 | **9.2** | 9.1 | 9.2 | Flat 1M rate (no surcharge) |
 | [**Grok 4.5**](https://aitoolcn.com/en/models/grok-4-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | xAI | US | 500K | $2.00 | **$0.20** | $6.00 | **9.2** | 9.4 | 9.3 | Standard tier |
-| [**腾讯混元 TurboS 2**](https://aitoolcn.com/en/models/hunyuan-turbos-2?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Tencent Hunyuan | CN | 512K | $0.50 | **$0.06** | $1.50 | **9.1** | 9.0 | 9.1 | Standard tier |
+| [**Tencent Hunyuan TurboS 2**](https://aitoolcn.com/en/models/hunyuan-turbos-2?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Tencent Hunyuan | CN | 512K | $0.50 | **$0.06** | $1.50 | **9.1** | 9.0 | 9.1 | Standard tier |
 | [**Kimi K2.7 Code**](https://aitoolcn.com/en/models/kimi-k2-7-code?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Moonshot AI | CN | 256K | $1.20 | **$0.15** | $4.80 | **9.1** | 9.3 | 9.1 | Standard tier |
 | [**Gemini 2.5 Pro**](https://aitoolcn.com/en/models/gemini-2-5-pro?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google | US | 1M | $10.00 | **$1.00** | $30.00 | **9.1** | 8.9 | 9.3 | Flat 1M rate (no surcharge) |
 | [**Claude Opus 4.6**](https://aitoolcn.com/en/models/claude-opus-4-6?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 200K | $14.00 | **$1.40** | $42.00 | **9.1** | 9.1 | 9.6 | Standard tier |
 | [**Qwen4-35B-A3B**](https://aitoolcn.com/en/models/qwen4-35b-a3b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 1M | $0.12 | **$0.03** | $0.36 | **9.0** | 8.8 | 8.9 | Apache-2.0 self-hostable |
 | [**Gemma 4 31B**](https://aitoolcn.com/en/models/gemma-4-31b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 256K | $0.15 | **$0.04** | $0.45 | **9.0** | 9.0 | 9.1 | Apache-2.0 self-hostable |
-| [**GLM-5.2**](https://aitoolcn.com/en/models/glm-5-2?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Z.ai / 智谱 | CN | 1M | $1.00 | **$0.10** | $3.50 | **9.0** | 9.6 | 9.4 | Flat 1M rate (no surcharge) |
+| [**GLM-5.2**](https://aitoolcn.com/en/models/glm-5-2?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Z.ai (Zhipu) | CN | 1M | $1.00 | **$0.10** | $3.50 | **9.0** | 9.6 | 9.4 | Flat 1M rate (no surcharge) |
 | [**Gemini 4 Hydrogen**](https://aitoolcn.com/en/models/gemini-4-hydrogen?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 1.05M | $1.50 | **$0.075** | $7.50 | **9.0** | 9.0 | 8.9 | Flat 1M rate (no surcharge) |
 | [**MiniMax M3.1 Flash**](https://aitoolcn.com/en/models/minimax-m3-1-flash?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MiniMax | CN | 1M | $0.15 | **$0.02** | $0.60 | **8.9** | 8.9 | 8.8 | Flat 1M rate (no surcharge) |
 | [**Mistral Large 3**](https://aitoolcn.com/en/models/mistral-large-3?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Mistral AI | EU | 256K | $2.00 | **$0.20** | $6.00 | **8.9** | 9.1 | 9.1 | Standard tier |
+| [**Muse Ember 1.1**](https://aitoolcn.com/en/models/muse-ember-1-1?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Meta | US | 1.05M | $0.07 | **$0.002** | $0.35 | **8.8** | 9.0 | 8.8 | Flat 1M rate (no surcharge) |
 | [**GLM-5.4-Air**](https://aitoolcn.com/en/models/glm-5-4-air?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Z.ai (Zhipu) | CN | 1M | $0.20 | **$0.03** | $0.60 | **8.7** | 9.0 | 8.9 | Flat 1M rate (no surcharge) |
 | [**Llama 4 Maverick**](https://aitoolcn.com/en/models/llama-4-maverick?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Meta | US | 1M | $0.20 | **$0.05** | $0.60 | **8.7** | 8.7 | 8.8 | Llama 4 Community self-hostable |
 | [**Qwen4-Coder-32B**](https://aitoolcn.com/en/models/qwen4-coder-32b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 256K | $0.20 | **$0.04** | $0.60 | **8.7** | 9.5 | 9.0 | Apache-2.0 self-hostable |
@@ -83,7 +85,7 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **42 frontier
 | [**Kimi K2**](https://aitoolcn.com/en/models/kimi-k2?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Moonshot AI | CN | 200K | $0.60 | **$0.15** | $2.50 | **8.3** | 8.2 | 8.8 | Modified MIT self-hostable |
 | [**Gemma 4 9B**](https://aitoolcn.com/en/models/gemma-4-9b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 128K | $0.05 | **$0.01** | $0.15 | **8.1** | 8.1 | 8.2 | Apache-2.0 self-hostable |
 | [**Codestral 26.05**](https://aitoolcn.com/en/models/codestral-2605?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Mistral AI | EU | 256K | $0.30 | **$0.05** | $0.90 | **8.1** | 9.3 | 8.5 | Standard tier |
-| [**豆包 1.5 Lite**](https://aitoolcn.com/en/models/doubao-1-5-lite?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | ByteDance / Volcengine | CN | 128K | $0.05 | **$0.01** | $0.15 | **7.9** | 7.9 | 8.1 | Standard tier |
+| [**Doubao 1.5 Lite**](https://aitoolcn.com/en/models/doubao-1-5-lite?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | ByteDance / Volcengine | CN | 128K | $0.05 | **$0.01** | $0.15 | **7.9** | 7.9 | 8.1 | Standard tier |
 
 ---
 
