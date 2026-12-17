@@ -91,12 +91,18 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **44 frontier
 
 ## Key Late-2026 Engineering Takeaways
 
-1. **The >272K Context Surcharge Trap**: While `GPT-6.2 Astra` and `Claude Fable 5.2` both list at `$8 input / $40 output`, OpenAI doubles input rates (`$16/1M`) and multiplies output by `1.5×` (`$60/1M`) whenever a single request exceeds `272,000` input tokens. Anthropic (`Claude Opus 5.5 / Fable 5.2`), Google (`Gemini 4`), `DeepSeek V4.1`, and `Qwen4` maintain flat pricing across the entire 1M window. ([Full Astra vs Fable 5.2 vs Carbon analysis](https://aitoolcn.com/compare/gpt-6-2-astra-vs-claude-fable-5-2-vs-gemini-4-carbon-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026))
-2. **Chinese 1M Flagships Cut Agent Bills by 75%–93%**:
+1. **Multi-Model Coding Router Unit Economics & DeepSeek-1214**:
+   - [Copilot Fusion Max vs Sakana Code vs DeepSeek/Kimi 80/20 Coding Router Unit Economics](https://aitoolcn.com/en/compare/copilot-fusion-max-vs-sakana-code-vs-deepseek-kimi-coding-router-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) — Terminal-Bench 4.1 cost-per-solved-task ($8.46 Fusion Max vs $5.51 Kimi K3.1 Pro, $23.71 marginal cost per extra solve).
+   - [DeepSeek-V4.1-Flash-1214 Deep Dive (Ascend 950DT Co-Trained, 83.3 OSWorld V2.1, 13.1 SWE-sweep)](https://aitoolcn.com/en/compare/deepseek-v4-1-flash-1214-review-guide-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
+2. **Hardware VRAM & OOM Benchmarks (RTX 4090/5090 vs Mac M4 Max)**:
+   - [Single-GPU RTX 4090 (24GB) / RTX 5090 (32GB) Local LLM VRAM & tok/s Matrix](https://aitoolcn.com/en/compare/rtx-4090-5090-24gb-32gb-local-llm-benchmark-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
+   - [Apple Silicon Mac M4 / M4 Max (16GB–128GB) MLX Speed & Unified Memory TCO](https://aitoolcn.com/en/compare/mac-m4-max-64gb-128gb-local-llm-benchmark-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
+3. **The >272K Context Surcharge Trap**: While `GPT-6.2 Astra` and `Claude Fable 5.2` both list at `$8 input / $40 output`, OpenAI doubles input rates (`$16/1M`) and multiplies output by `1.5×` (`$60/1M`) whenever a single request exceeds `272,000` input tokens. Anthropic (`Claude Opus 5.5 / Fable 5.2`), Google (`Gemini 4`), `DeepSeek V4.1`, and `Qwen4` maintain flat pricing across the entire 1M window. ([Full Astra vs Fable 5.2 vs Carbon analysis](https://aitoolcn.com/compare/gpt-6-2-astra-vs-claude-fable-5-2-vs-gemini-4-carbon-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026))
+4. **Chinese 1M Flagships Cut Agent Bills by 75%–93%**:
    - [DeepSeek V4.1 vs Qwen4-Max vs Kimi K3.1 Pro vs GLM-5.4 Benchmark](https://aitoolcn.com/en/compare/deepseek-v4-1-vs-qwen4-max-vs-kimi-k3-1-vs-glm-5-4-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
    - [MiniMax M4 (2.74T MoE, $0.05/1M cached) vs Chinese Flagships](https://aitoolcn.com/en/compare/minimax-m4-vs-deepseek-v4-1-vs-qwen4-max-vs-kimi-k3-1-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
    - [Qwen4-35B-A3B Local Deployment vs Cloud API Break-Even Math](https://aitoolcn.com/en/compare/qwen4-35b-a3b-local-vs-api-2026?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
-3. **Popular Direct Head-to-Heads**:
+5. **Popular Direct Head-to-Heads**:
    - [DeepSeek V4.1 vs GPT-6.2 Astra](https://aitoolcn.com/en/models/vs/deepseek-v4-1-vs-gpt-6-2-astra?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
    - [DeepSeek V4.1 vs Claude Opus 5.5](https://aitoolcn.com/en/models/vs/deepseek-v4-1-vs-claude-opus-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
    - [Qwen4-35B-A3B vs Gemma 4 31B](https://aitoolcn.com/en/models/vs/qwen4-35b-a3b-vs-gemma-4-31b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)

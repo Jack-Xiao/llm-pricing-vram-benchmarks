@@ -30,6 +30,10 @@
 
 ## 深度实测横评索引
 
+- [DeepSeek-V4.1-Flash-1214 深度实测：昇腾 950DT 联合训练、Computer Use 与 6 大真实案例](https://aitoolcn.com/compare/deepseek-v4-1-flash-1214-review-guide-2026?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
+- [多模型编码路由实测：Copilot Fusion Max、Sakana Code vs Claude Code + DeepSeek/Kimi 真实账单](https://aitoolcn.com/compare/copilot-fusion-max-vs-sakana-code-vs-deepseek-kimi-coding-router-2026?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
+- [单卡 RTX 4090 / 5090 本地跑大模型实测总表：Qwen4-35B、Coder-32B 速度与爆显存红线](https://aitoolcn.com/compare/rtx-4090-5090-24gb-32gb-local-llm-benchmark-2026?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
+- [Mac M4 / M4 Max (16GB–128GB) 本地跑大模型实测总表：MLX 速度、统一内存红线与回本账](https://aitoolcn.com/compare/mac-m4-max-64gb-128gb-local-llm-benchmark-2026?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
 - [国产大模型哪个好？DeepSeek V4.1、MiniMax M4、Qwen4、Kimi、豆包实测](https://aitoolcn.com/compare/chinese-ai-models-2026?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
 - [GPT-6.2 Astra vs Claude Fable 5.2 vs Gemini 4 Carbon 三大闭源旗舰计费陷阱拆解](https://aitoolcn.com/compare/gpt-6-2-astra-vs-claude-fable-5-2-vs-gemini-4-carbon-2026?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
 - [Qwen4-35B-A3B 本地部署 vs 云端低价 API 回本周期实算](https://aitoolcn.com/compare/qwen4-35b-a3b-local-vs-api-2026?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
