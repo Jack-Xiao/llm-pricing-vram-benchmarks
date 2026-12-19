@@ -1,8 +1,8 @@
-# 2026.12 国内外 44 款大模型 API 真实价格、缓存折扣与本地显存 (VRAM) 基准库
+# 2026.12 国内外 45 款大模型 API 真实价格、缓存折扣与本地显存 (VRAM) 基准库
 
-[**English**](./README.md) | [**简体中文**](./README.zh-CN.md) | [**在线 44 款性价比天梯榜**](https://aitoolcn.com/leaderboard?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**本地部署显存计算器**](https://aitoolcn.com/calculators/local-llm-vram?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**API 真实月账单计算器**](https://aitoolcn.com/calculators/api-cost?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
+[**English**](./README.md) | [**简体中文**](./README.zh-CN.md) | [**在线 45 款性价比天梯榜**](https://aitoolcn.com/leaderboard?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**本地部署显存计算器**](https://aitoolcn.com/calculators/local-llm-vram?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**API 真实月账单计算器**](https://aitoolcn.com/calculators/api-cost?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
 
-本仓库开源整理了截至 **2026 年 12 月**主流 **44 款国内外闭源旗舰与开放权重模型**的核验数据（JSON + CSV，`CC-BY-4.0` 协议），完整覆盖 **Prompt 缓存读取折扣价、单次超 272K 上下文翻倍加价陷阱、国内免代理直连状态**，以及 `Qwen4-35B-A3B`、`Qwen4-Coder-32B`、`Qwen4-72B`、`DeepSeek V4.1`、`GLM-Z1-32B`、`Gemma 4`、`Llama 4` 的 **Q4 / Q8 / BF16 本地显存占用**。
+本仓库开源整理了截至 **2026 年 12 月**主流 **45 款国内外闭源旗舰与开放权重模型**的核验数据（JSON + CSV，`CC-BY-4.0` 协议），完整覆盖 **Prompt 缓存读取折扣价、单次超 272K 上下文翻倍加价陷阱、国内免代理直连状态**，以及 `Qwen4-35B-A3B`、`Qwen4-Coder-32B`、`Qwen4-72B`、`DeepSeek V4.1`、`GLM-Z1-32B`、`Gemma 4`、`Llama 4` 的 **Q4 / Q8 / BF16 本地显存占用**。
 
 ## 在线交互式算账工具（免登录即开即用）
 
@@ -20,8 +20,8 @@
 | [**Qwen4-72B**](https://aitoolcn.com/models/qwen4-72b?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Dense (72B) | `Apache-2.0` | 1M | **43 GB** | 78 GB | 148 GB | 双卡 3090/4090 (48G) / 64G Mac |
 | [**Qwen4-35B-A3B**](https://aitoolcn.com/models/qwen4-35b-a3b?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (35B/3B) | `Apache-2.0` | 1M | **21 GB** | 37 GB | 72 GB | 单张 RTX 3090/4090 (24G) / 32G Mac |
 | [**Gemma 4 31B**](https://aitoolcn.com/models/gemma-4-31b?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Dense (31B) | `Apache-2.0` | 256K | **19 GB** | 34 GB | 64 GB | 单张 RTX 3090/4090 (24G) / 32G Mac |
-| [**Llama 4 Maverick**](https://aitoolcn.com/models/llama-4-maverick?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (400B/17B) | `Llama 4 Community` | 1M | **215 GB** | 410 GB | 810 GB | 多机多卡 H100/H800 集群 |
 | [**Qwen4-Coder-32B**](https://aitoolcn.com/models/qwen4-coder-32b?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Dense (32B) | `Apache-2.0` | 256K | **19.5 GB** | 35 GB | 66 GB | 单张 RTX 3090/4090 (24G) / 32G Mac |
+| [**Llama 4 Maverick**](https://aitoolcn.com/models/llama-4-maverick?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (400B/17B) | `Llama 4 Community` | 1M | **215 GB** | 410 GB | 810 GB | 多机多卡 H100/H800 集群 |
 | [**GLM-Z1-32B**](https://aitoolcn.com/models/glm-z1-32b?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Dense (32B) | `MIT` | 128K | **19.5 GB** | 35 GB | 66 GB | 单张 RTX 3090/4090 (24G) / 32G Mac |
 | [**DeepSeek R1**](https://aitoolcn.com/models/deepseek-r1?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (671B/37B) | `MIT` | 128K | **378 GB** | 710 GB | 1350 GB | 多机多卡 H100/H800 集群 |
 | [**Llama 4 Scout**](https://aitoolcn.com/models/llama-4-scout?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (109B/17B) | `Llama 4 Community` | 10M | **62 GB** | 116 GB | 222 GB | 单张 A100/H100 80G / 96G+ Mac |

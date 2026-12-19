@@ -17,6 +17,7 @@ deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,CN,MIT,MoE,1M,0.3,0.006,1.2,9.4
 doubao-seed-2-0-pro,Doubao Seed 2.0 Pro,ByteDance / Volcengine,CN,Proprietary,MoE,1M,0.45,0.05,1.6,9.4,9.2,9.4,9.7,6.47,,,,,,https://aitoolcn.com/en/models/doubao-seed-2-0-pro
 claude-opus-4-8,Claude Opus 4.8,Anthropic,US,Proprietary,Proprietary,1M,5,0.25,25,9.4,9.7,9.8,8.9,2.62,,,,,,https://aitoolcn.com/en/models/claude-opus-4-8
 qwen4-72b,Qwen4-72B,Alibaba / Qwen,CN,Apache-2.0,Dense,1M,0.4,0.06,1.2,9.3,9.2,9.3,9.6,6.75,72,72,43,78,148,https://aitoolcn.com/en/models/qwen4-72b
+gemini-helium,Gemini Helium,Google DeepMind,US,Proprietary,Proprietary,1M,1.5,0.075,7.5,9.3,9.3,9.2,8.9,4.01,,,,,,https://aitoolcn.com/en/models/gemini-helium
 gpt-6-2-sol,GPT-6.2 Sol,OpenAI,US,Proprietary,Proprietary,1.05M,2,0.1,10,9.3,9.4,9.3,9,3.6,,,,,,https://aitoolcn.com/en/models/gpt-6-2-sol
 claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,US,Proprietary,Proprietary,1M,2,0.1,10,9.3,9.6,9.3,9.4,3.6,,,,,,https://aitoolcn.com/en/models/claude-sonnet-5-5
 qwen4-plus,Qwen4-Plus,Alibaba / Qwen,CN,Proprietary,MoE,1M,0.4,0.05,1.2,9.2,9.1,9.2,9.6,6.67,,,,,,https://aitoolcn.com/en/models/qwen4-plus
@@ -32,9 +33,9 @@ gemini-4-hydrogen,Gemini 4 Hydrogen,Google DeepMind,US,Proprietary,Proprietary,1
 minimax-m3-1-flash,MiniMax M3.1 Flash,MiniMax,CN,Proprietary,MoE,1M,0.15,0.02,0.6,8.9,8.9,8.8,9.4,7.56,,,,,,https://aitoolcn.com/en/models/minimax-m3-1-flash
 mistral-large-3,Mistral Large 3,Mistral AI,EU,Proprietary,Proprietary,256K,2,0.2,6,8.9,9.1,9.1,8.3,3.83,,,,,,https://aitoolcn.com/en/models/mistral-large-3
 muse-ember-1-1,Muse Ember 1.1,Meta,US,Proprietary,Proprietary,1.05M,0.07,0.002,0.35,8.8,9,8.8,8.1,8.02,,,,,,https://aitoolcn.com/en/models/muse-ember-1-1
+qwen4-coder-32b,Qwen4-Coder-32B,Alibaba / Qwen,CN,Apache-2.0,Dense,256K,0.2,0.04,0.6,8.7,9.5,9,9.3,7.24,32,32,19.5,35,66,https://aitoolcn.com/en/models/qwen4-coder-32b
 glm-5-4-air,GLM-5.4-Air,Z.ai (Zhipu),CN,Proprietary,MoE,1M,0.2,0.03,0.6,8.7,9,8.9,9.4,7.24,,,,,,https://aitoolcn.com/en/models/glm-5-4-air
 llama-4-maverick,Llama 4 Maverick,Meta,US,Llama 4 Community,MoE,1M,0.2,0.05,0.6,8.7,8.7,8.8,8.2,7.24,400,17,215,410,810,https://aitoolcn.com/en/models/llama-4-maverick
-qwen4-coder-32b,Qwen4-Coder-32B,Alibaba / Qwen,CN,Apache-2.0,Dense,256K,0.2,0.04,0.6,8.7,9.5,9,9.3,7.24,32,32,19.5,35,66,https://aitoolcn.com/en/models/qwen4-coder-32b
 glm-z1-32b,GLM-Z1-32B,Z.ai (Zhipu),CN,MIT,Dense,128K,0.14,0.03,0.4,8.6,9,9,9.5,7.54,32,32,19.5,35,66,https://aitoolcn.com/en/models/glm-z1-32b
 deepseek-r1,DeepSeek R1,DeepSeek,CN,MIT,MoE,128K,0.55,0.14,2.19,8.6,8.8,9.1,9.3,5.49,671,37,378,710,1350,https://aitoolcn.com/en/models/deepseek-r1
 grok-3,Grok 3,xAI,US,Proprietary,Proprietary,128K,8,0.8,24,8.6,8.6,8.9,8,2.26,,,,,,https://aitoolcn.com/en/models/grok-3

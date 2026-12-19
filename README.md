@@ -2,7 +2,7 @@
 
 [**English**](./README.md) | [**简体中文**](./README.zh-CN.md) | [**Live Interactive Leaderboard**](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**GPU & Mac VRAM Calculator**](https://aitoolcn.com/en/calculators/local-llm-vram?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**API Cost & 80/20 Router Calculator**](https://aitoolcn.com/en/calculators/api-cost?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
 
-An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **44 frontier and open-weight LLMs** across US, Chinese, and European labs—including **real prompt cache read prices**, **hidden long-context surcharges (>272K)**, and **exact local self-hosting VRAM footprints (Weights + KV Cache)** for `Qwen4-35B-A3B`, `Qwen4-72B`, `Qwen4-Coder-32B`, `DeepSeek V4.1`, `MiniMax M4`, `Kimi K3.1`, `GLM-5.4`, `Gemma 4`, `Llama 4`, `GPT-6.2`, `Claude 5.5`, and `Gemini 4`.
+An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **45 frontier and open-weight LLMs** across US, Chinese, and European labs—including **real prompt cache read prices**, **hidden long-context surcharges (>272K)**, and **exact local self-hosting VRAM footprints (Weights + KV Cache)** for `Qwen4-35B-A3B`, `Qwen4-72B`, `Qwen4-Coder-32B`, `DeepSeek V4.1`, `MiniMax M4`, `Kimi K3.1`, `GLM-5.4`, `Gemma 4`, `Llama 4`, `GPT-6.2`, `Claude 5.5`, and `Gemini 4`.
 
 ---
 
@@ -10,7 +10,7 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **44 frontier
 
 - **[Open-Weight LLM GPU & Apple Silicon VRAM Calculator](https://aitoolcn.com/en/calculators/local-llm-vram?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Test RTX 4060 Ti / 4090 / 5090, Mac M4 16GB–128GB, or H100 clusters across `Q4_K_M`, `Q8/FP8`, and `BF16` with live KV cache scaling and estimated `tok/s`.
 - **[LLM API Real Monthly Bill & 80/20 Hybrid Routing Calculator](https://aitoolcn.com/en/calculators/api-cost?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Simulate daily calls, input/output tokens, prompt cache hit %, and OpenAI `>272K` 2× surcharges.
-- **[Live 44-Model Capability vs. Price Value Leaderboard](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Sortable by Coding, Reasoning, Chinese Mastery, API Cost, and Value Index (embeddable via `<iframe>`).
+- **[Live 45-Model Capability vs. Price Value Leaderboard](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Sortable by Coding, Reasoning, Chinese Mastery, API Cost, and Value Index (embeddable via `<iframe>`).
 - **[Public JSON API Endpoint](https://aitoolcn.com/api/public/models)** — Live static CORS-enabled JSON feed.
 
 ---
@@ -26,8 +26,8 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **44 frontier
 | [**Qwen4-72B**](https://aitoolcn.com/en/models/qwen4-72b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Dense (72B) | `Apache-2.0` | 1M | **43 GB** | 78 GB | 148 GB | Dual 24GB GPU (48GB) / 64GB Mac |
 | [**Qwen4-35B-A3B**](https://aitoolcn.com/en/models/qwen4-35b-a3b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (35B / 3B active) | `Apache-2.0` | 1M | **21 GB** | 37 GB | 72 GB | Single RTX 3090/4090 (24GB) / 32GB Mac |
 | [**Gemma 4 31B**](https://aitoolcn.com/en/models/gemma-4-31b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Dense (31B) | `Apache-2.0` | 256K | **19 GB** | 34 GB | 64 GB | Single RTX 3090/4090 (24GB) / 32GB Mac |
-| [**Llama 4 Maverick**](https://aitoolcn.com/en/models/llama-4-maverick?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (400B / 17B active) | `Llama 4 Community` | 1M | **215 GB** | 410 GB | 810 GB | Multi-GPU H100/H800 Cluster |
 | [**Qwen4-Coder-32B**](https://aitoolcn.com/en/models/qwen4-coder-32b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Dense (32B) | `Apache-2.0` | 256K | **19.5 GB** | 35 GB | 66 GB | Single RTX 3090/4090 (24GB) / 32GB Mac |
+| [**Llama 4 Maverick**](https://aitoolcn.com/en/models/llama-4-maverick?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (400B / 17B active) | `Llama 4 Community` | 1M | **215 GB** | 410 GB | 810 GB | Multi-GPU H100/H800 Cluster |
 | [**GLM-Z1-32B**](https://aitoolcn.com/en/models/glm-z1-32b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Dense (32B) | `MIT` | 128K | **19.5 GB** | 35 GB | 66 GB | Single RTX 3090/4090 (24GB) / 32GB Mac |
 | [**DeepSeek R1**](https://aitoolcn.com/en/models/deepseek-r1?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (671B / 37B active) | `MIT` | 128K | **378 GB** | 710 GB | 1350 GB | Multi-GPU H100/H800 Cluster |
 | [**Llama 4 Scout**](https://aitoolcn.com/en/models/llama-4-scout?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MoE (109B / 17B active) | `Llama 4 Community` | 10M | **62 GB** | 116 GB | 222 GB | Single A100/H100 80GB / 96GB+ Mac |
@@ -38,7 +38,7 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **44 frontier
 
 ---
 
-## Part 2: Complete 44-Model API Pricing & Benchmark Table (USD per 1M Tokens)
+## Part 2: Complete 45-Model API Pricing & Benchmark Table (USD per 1M Tokens)
 
 | Model | Vendor | Origin | Context | Input ($/1M) | Cached In ($/1M) | Output ($/1M) | Overall | Coding | Reasoning | Billing Notes |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -60,6 +60,7 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **44 frontier
 | [**Doubao Seed 2.0 Pro**](https://aitoolcn.com/en/models/doubao-seed-2-0-pro?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | ByteDance / Volcengine | CN | 1M | $0.45 | **$0.05** | $1.60 | **9.4** | 9.2 | 9.4 | Flat 1M rate (no surcharge) |
 | [**Claude Opus 4.8**](https://aitoolcn.com/en/models/claude-opus-4-8?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $5.00 | **$0.25** | $25.00 | **9.4** | 9.7 | 9.8 | Flat 1M rate (no surcharge) |
 | [**Qwen4-72B**](https://aitoolcn.com/en/models/qwen4-72b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 1M | $0.40 | **$0.06** | $1.20 | **9.3** | 9.2 | 9.3 | Apache-2.0 self-hostable |
+| [**Gemini Helium**](https://aitoolcn.com/en/models/gemini-helium?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 1M | $1.50 | **$0.075** | $7.50 | **9.3** | 9.3 | 9.2 | Flat 1M rate (no surcharge) |
 | [**GPT-6.2 Sol**](https://aitoolcn.com/en/models/gpt-6-2-sol?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 1.05M | $2.00 | **$0.10** | $10.00 | **9.3** | 9.4 | 9.3 | > 272K input triggers 2× surcharge |
 | [**Claude Sonnet 5.5**](https://aitoolcn.com/en/models/claude-sonnet-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $2.00 | **$0.10** | $10.00 | **9.3** | 9.6 | 9.3 | Flat 1M rate (no surcharge) |
 | [**Qwen4-Plus**](https://aitoolcn.com/en/models/qwen4-plus?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 1M | $0.40 | **$0.05** | $1.20 | **9.2** | 9.1 | 9.2 | Flat 1M rate (no surcharge) |
@@ -75,9 +76,9 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **44 frontier
 | [**MiniMax M3.1 Flash**](https://aitoolcn.com/en/models/minimax-m3-1-flash?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MiniMax | CN | 1M | $0.15 | **$0.02** | $0.60 | **8.9** | 8.9 | 8.8 | Flat 1M rate (no surcharge) |
 | [**Mistral Large 3**](https://aitoolcn.com/en/models/mistral-large-3?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Mistral AI | EU | 256K | $2.00 | **$0.20** | $6.00 | **8.9** | 9.1 | 9.1 | Standard tier |
 | [**Muse Ember 1.1**](https://aitoolcn.com/en/models/muse-ember-1-1?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Meta | US | 1.05M | $0.07 | **$0.002** | $0.35 | **8.8** | 9.0 | 8.8 | Flat 1M rate (no surcharge) |
+| [**Qwen4-Coder-32B**](https://aitoolcn.com/en/models/qwen4-coder-32b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 256K | $0.20 | **$0.04** | $0.60 | **8.7** | 9.5 | 9.0 | Apache-2.0 self-hostable |
 | [**GLM-5.4-Air**](https://aitoolcn.com/en/models/glm-5-4-air?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Z.ai (Zhipu) | CN | 1M | $0.20 | **$0.03** | $0.60 | **8.7** | 9.0 | 8.9 | Flat 1M rate (no surcharge) |
 | [**Llama 4 Maverick**](https://aitoolcn.com/en/models/llama-4-maverick?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Meta | US | 1M | $0.20 | **$0.05** | $0.60 | **8.7** | 8.7 | 8.8 | Llama 4 Community self-hostable |
-| [**Qwen4-Coder-32B**](https://aitoolcn.com/en/models/qwen4-coder-32b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 256K | $0.20 | **$0.04** | $0.60 | **8.7** | 9.5 | 9.0 | Apache-2.0 self-hostable |
 | [**GLM-Z1-32B**](https://aitoolcn.com/en/models/glm-z1-32b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Z.ai (Zhipu) | CN | 128K | $0.14 | **$0.03** | $0.40 | **8.6** | 9.0 | 9.0 | MIT self-hostable |
 | [**DeepSeek R1**](https://aitoolcn.com/en/models/deepseek-r1?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | DeepSeek | CN | 128K | $0.55 | **$0.14** | $2.19 | **8.6** | 8.8 | 9.1 | MIT self-hostable |
 | [**Grok 3**](https://aitoolcn.com/en/models/grok-3?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | xAI | US | 128K | $8.00 | **$0.80** | $24.00 | **8.6** | 8.6 | 8.9 | Standard tier |
