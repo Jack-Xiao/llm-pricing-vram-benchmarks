@@ -1,9 +1,12 @@
 slug,name,vendor,origin,license,architecture,context_window,input_usd_1m,cached_input_usd_1m,output_usd_1m,overall_score,coding_score,reasoning_score,chinese_score,value_index,total_params_b,active_params_b,vram_q4_gb,vram_q8_gb,vram_fp16_gb,url_en
+claude-opus-5-6,Claude Opus 5.6,Anthropic,US,Proprietary,Proprietary,1M,4,0.2,20,9.8,9.9,9.9,9.6,2.95,,,,,,https://aitoolcn.com/en/models/claude-opus-5-6
 gpt-6-3-astra,GPT-6.3 Astra,OpenAI,US,Proprietary,Proprietary,1.05M,8,0.4,40,9.7,9.8,9.9,9.2,2.33,,,,,,https://aitoolcn.com/en/models/gpt-6-3-astra
 claude-fable-5-2,Claude Fable 5.2,Anthropic,US,Proprietary,Proprietary,1M,8,0.4,40,9.7,9.9,9.8,9.6,2.33,,,,,,https://aitoolcn.com/en/models/claude-fable-5-2
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,US,Proprietary,Proprietary,1M,2,0.1,10,9.6,9.8,9.6,9.5,3.71,,,,,,https://aitoolcn.com/en/models/claude-sonnet-5-6
 gemini-4-carbon,Gemini 4 Carbon,Google DeepMind,US,Proprietary,Proprietary,1M,4,0.2,20,9.6,9.6,9.7,9.1,2.89,,,,,,https://aitoolcn.com/en/models/gemini-4-carbon
 gpt-5-5,GPT-5.5,OpenAI,US,Proprietary,Proprietary,400K,5,0.5,20,9.6,9.7,9.8,9.2,2.8,,,,,,https://aitoolcn.com/en/models/gpt-5-5
 gpt-6-2-astra,GPT-6.2 Astra,OpenAI,US,Proprietary,Proprietary,1.05M,8,0.4,40,9.6,9.7,9.8,9.2,2.3,,,,,,https://aitoolcn.com/en/models/gpt-6-2-astra
+kimi-k3-2-flash,Kimi K3.2 Flash,Moonshot AI (Kimi),CN,Proprietary (Open Weights Coming Soon),MoE,1M,0.3,0.006,1.2,9.5,9.5,9.5,9.7,7.11,,,,,,https://aitoolcn.com/en/models/kimi-k3-2-flash
 deepseek-v4-1,DeepSeek V4.1,DeepSeek,CN,MIT,MoE,1M,0.55,0.07,2.19,9.5,9.6,9.7,9.7,6.07,685,37,385,720,1380,https://aitoolcn.com/en/models/deepseek-v4-1
 minimax-m4,MiniMax M4,MiniMax,CN,Proprietary (Weights Announced),MoE,1M,0.8,0.05,3.1,9.5,9.6,9.6,9.5,5.41,,,,,,https://aitoolcn.com/en/models/minimax-m4
 glm-5-4,GLM-5.4,Z.ai (Zhipu),CN,Proprietary,MoE,1M,1.2,0.12,4,9.5,9.7,9.5,9.6,4.84,,,,,,https://aitoolcn.com/en/models/glm-5-4
@@ -18,8 +21,8 @@ doubao-seed-2-0-pro,Doubao Seed 2.0 Pro,ByteDance / Volcengine,CN,Proprietary,Mo
 claude-opus-4-8,Claude Opus 4.8,Anthropic,US,Proprietary,Proprietary,1M,5,0.25,25,9.4,9.7,9.8,8.9,2.62,,,,,,https://aitoolcn.com/en/models/claude-opus-4-8
 qwen4-72b,Qwen4-72B,Alibaba / Qwen,CN,Apache-2.0,Dense,1M,0.4,0.06,1.2,9.3,9.2,9.3,9.6,6.75,72,72,43,78,148,https://aitoolcn.com/en/models/qwen4-72b
 gemini-helium,Gemini Helium,Google DeepMind,US,Proprietary,Proprietary,1M,1.5,0.075,7.5,9.3,9.3,9.2,8.9,4.01,,,,,,https://aitoolcn.com/en/models/gemini-helium
-gpt-6-2-sol,GPT-6.2 Sol,OpenAI,US,Proprietary,Proprietary,1.05M,2,0.1,10,9.3,9.4,9.3,9,3.6,,,,,,https://aitoolcn.com/en/models/gpt-6-2-sol
 claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,US,Proprietary,Proprietary,1M,2,0.1,10,9.3,9.6,9.3,9.4,3.6,,,,,,https://aitoolcn.com/en/models/claude-sonnet-5-5
+gpt-6-2-sol,GPT-6.2 Sol,OpenAI,US,Proprietary,Proprietary,1.05M,2,0.1,10,9.3,9.4,9.3,9,3.6,,,,,,https://aitoolcn.com/en/models/gpt-6-2-sol
 qwen4-plus,Qwen4-Plus,Alibaba / Qwen,CN,Proprietary,MoE,1M,0.4,0.05,1.2,9.2,9.1,9.2,9.6,6.67,,,,,,https://aitoolcn.com/en/models/qwen4-plus
 grok-4-5,Grok 4.5,xAI,US,Proprietary,Proprietary,500K,2,0.2,6,9.2,9.4,9.3,8.7,3.96,,,,,,https://aitoolcn.com/en/models/grok-4-5
 hunyuan-turbos-2,Tencent Hunyuan TurboS 2,Tencent Hunyuan,CN,Proprietary,MoE,512K,0.5,0.06,1.5,9.1,9,9.1,9.5,6.24,,,,,,https://aitoolcn.com/en/models/hunyuan-turbos-2

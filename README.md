@@ -2,7 +2,7 @@
 
 [**English**](./README.md) | [**简体中文**](./README.zh-CN.md) | [**Live Interactive Leaderboard**](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**GPU & Mac VRAM Calculator**](https://aitoolcn.com/en/calculators/local-llm-vram?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**API Cost & 80/20 Router Calculator**](https://aitoolcn.com/en/calculators/api-cost?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
 
-An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **45 frontier and open-weight LLMs** across US, Chinese, and European labs—including **real prompt cache read prices**, **hidden long-context surcharges (>272K)**, and **exact local self-hosting VRAM footprints (Weights + KV Cache)** for `Qwen4-35B-A3B`, `Qwen4-72B`, `Qwen4-Coder-32B`, `DeepSeek V4.1`, `MiniMax M4`, `Kimi K3.1`, `GLM-5.4`, `Gemma 4`, `Llama 4`, `GPT-6.2`, `Claude 5.5`, and `Gemini 4`.
+An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **48 frontier and open-weight LLMs** across US, Chinese, and European labs—including **real prompt cache read prices**, **hidden long-context surcharges (>272K)**, and **exact local self-hosting VRAM footprints (Weights + KV Cache)** for `Qwen4-35B-A3B`, `Qwen4-72B`, `Qwen4-Coder-32B`, `DeepSeek V4.1`, `MiniMax M4`, `Kimi K3.1`, `GLM-5.4`, `Gemma 4`, `Llama 4`, `GPT-6.2`, `Claude 5.5`, and `Gemini 4`.
 
 ---
 
@@ -10,7 +10,7 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **45 frontier
 
 - **[Open-Weight LLM GPU & Apple Silicon VRAM Calculator](https://aitoolcn.com/en/calculators/local-llm-vram?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Test RTX 4060 Ti / 4090 / 5090, Mac M4 16GB–128GB, or H100 clusters across `Q4_K_M`, `Q8/FP8`, and `BF16` with live KV cache scaling and estimated `tok/s`.
 - **[LLM API Real Monthly Bill & 80/20 Hybrid Routing Calculator](https://aitoolcn.com/en/calculators/api-cost?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Simulate daily calls, input/output tokens, prompt cache hit %, and OpenAI `>272K` 2× surcharges.
-- **[Live 45-Model Capability vs. Price Value Leaderboard](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Sortable by Coding, Reasoning, Chinese Mastery, API Cost, and Value Index (embeddable via `<iframe>`).
+- **[Live 48-Model Capability vs. Price Value Leaderboard](https://aitoolcn.com/en/leaderboard?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)** — Sortable by Coding, Reasoning, Chinese Mastery, API Cost, and Value Index (embeddable via `<iframe>`).
 - **[Public JSON API Endpoint](https://aitoolcn.com/api/public/models)** — Live static CORS-enabled JSON feed.
 
 ---
@@ -38,15 +38,18 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **45 frontier
 
 ---
 
-## Part 2: Complete 45-Model API Pricing & Benchmark Table (USD per 1M Tokens)
+## Part 2: Complete 48-Model API Pricing & Benchmark Table (USD per 1M Tokens)
 
 | Model | Vendor | Origin | Context | Input ($/1M) | Cached In ($/1M) | Output ($/1M) | Overall | Coding | Reasoning | Billing Notes |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| [**Claude Opus 5.6**](https://aitoolcn.com/en/models/claude-opus-5-6?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $4.00 | **$0.20** | $20.00 | **9.8** | 9.9 | 9.9 | Flat 1M rate (no surcharge) |
 | [**GPT-6.3 Astra**](https://aitoolcn.com/en/models/gpt-6-3-astra?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 1.05M | $8.00 | **$0.40** | $40.00 | **9.7** | 9.8 | 9.9 | > 272K input triggers 2× surcharge |
 | [**Claude Fable 5.2**](https://aitoolcn.com/en/models/claude-fable-5-2?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $8.00 | **$0.40** | $40.00 | **9.7** | 9.9 | 9.8 | Flat 1M rate (no surcharge) |
+| [**Claude Sonnet 5.6**](https://aitoolcn.com/en/models/claude-sonnet-5-6?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $2.00 | **$0.10** | $10.00 | **9.6** | 9.8 | 9.6 | Flat 1M rate (no surcharge) |
 | [**Gemini 4 Carbon**](https://aitoolcn.com/en/models/gemini-4-carbon?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 1M | $4.00 | **$0.20** | $20.00 | **9.6** | 9.6 | 9.7 | Flat 1M rate (no surcharge) |
 | [**GPT-5.5**](https://aitoolcn.com/en/models/gpt-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 400K | $5.00 | **$0.50** | $20.00 | **9.6** | 9.7 | 9.8 | Standard tier |
 | [**GPT-6.2 Astra**](https://aitoolcn.com/en/models/gpt-6-2-astra?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 1.05M | $8.00 | **$0.40** | $40.00 | **9.6** | 9.7 | 9.8 | > 272K input triggers 2× surcharge |
+| [**Kimi K3.2 Flash**](https://aitoolcn.com/en/models/kimi-k3-2-flash?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Moonshot AI (Kimi) | CN | 1M | $0.30 | **$0.006** | $1.20 | **9.5** | 9.5 | 9.5 | Flat 1M rate (no surcharge) |
 | [**DeepSeek V4.1**](https://aitoolcn.com/en/models/deepseek-v4-1?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | DeepSeek | CN | 1M | $0.55 | **$0.07** | $2.19 | **9.5** | 9.6 | 9.7 | MIT self-hostable |
 | [**MiniMax M4**](https://aitoolcn.com/en/models/minimax-m4?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | MiniMax | CN | 1M | $0.80 | **$0.05** | $3.10 | **9.5** | 9.6 | 9.6 | Flat 1M rate (no surcharge) |
 | [**GLM-5.4**](https://aitoolcn.com/en/models/glm-5-4?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Z.ai (Zhipu) | CN | 1M | $1.20 | **$0.12** | $4.00 | **9.5** | 9.7 | 9.5 | Flat 1M rate (no surcharge) |
@@ -61,8 +64,8 @@ An open, structured dataset (**JSON + CSV**, `CC-BY-4.0`) tracking **45 frontier
 | [**Claude Opus 4.8**](https://aitoolcn.com/en/models/claude-opus-4-8?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $5.00 | **$0.25** | $25.00 | **9.4** | 9.7 | 9.8 | Flat 1M rate (no surcharge) |
 | [**Qwen4-72B**](https://aitoolcn.com/en/models/qwen4-72b?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 1M | $0.40 | **$0.06** | $1.20 | **9.3** | 9.2 | 9.3 | Apache-2.0 self-hostable |
 | [**Gemini Helium**](https://aitoolcn.com/en/models/gemini-helium?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Google DeepMind | US | 1M | $1.50 | **$0.075** | $7.50 | **9.3** | 9.3 | 9.2 | Flat 1M rate (no surcharge) |
-| [**GPT-6.2 Sol**](https://aitoolcn.com/en/models/gpt-6-2-sol?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 1.05M | $2.00 | **$0.10** | $10.00 | **9.3** | 9.4 | 9.3 | > 272K input triggers 2× surcharge |
 | [**Claude Sonnet 5.5**](https://aitoolcn.com/en/models/claude-sonnet-5-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Anthropic | US | 1M | $2.00 | **$0.10** | $10.00 | **9.3** | 9.6 | 9.3 | Flat 1M rate (no surcharge) |
+| [**GPT-6.2 Sol**](https://aitoolcn.com/en/models/gpt-6-2-sol?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | OpenAI | US | 1.05M | $2.00 | **$0.10** | $10.00 | **9.3** | 9.4 | 9.3 | > 272K input triggers 2× surcharge |
 | [**Qwen4-Plus**](https://aitoolcn.com/en/models/qwen4-plus?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Alibaba / Qwen | CN | 1M | $0.40 | **$0.05** | $1.20 | **9.2** | 9.1 | 9.2 | Flat 1M rate (no surcharge) |
 | [**Grok 4.5**](https://aitoolcn.com/en/models/grok-4-5?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | xAI | US | 500K | $2.00 | **$0.20** | $6.00 | **9.2** | 9.4 | 9.3 | Standard tier |
 | [**Tencent Hunyuan TurboS 2**](https://aitoolcn.com/en/models/hunyuan-turbos-2?utm_source=github&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | Tencent Hunyuan | CN | 512K | $0.50 | **$0.06** | $1.50 | **9.1** | 9.0 | 9.1 | Standard tier |

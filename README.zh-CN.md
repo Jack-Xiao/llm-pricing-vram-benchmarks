@@ -1,8 +1,8 @@
-# 2026.12 国内外 45 款大模型 API 真实价格、缓存折扣与本地显存 (VRAM) 基准库
+# 2026.12 国内外 48 款大模型 API 真实价格、缓存折扣与本地显存 (VRAM) 基准库
 
-[**English**](./README.md) | [**简体中文**](./README.zh-CN.md) | [**在线 45 款性价比天梯榜**](https://aitoolcn.com/leaderboard?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**本地部署显存计算器**](https://aitoolcn.com/calculators/local-llm-vram?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**API 真实月账单计算器**](https://aitoolcn.com/calculators/api-cost?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
+[**English**](./README.md) | [**简体中文**](./README.zh-CN.md) | [**在线 48 款性价比天梯榜**](https://aitoolcn.com/leaderboard?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**本地部署显存计算器**](https://aitoolcn.com/calculators/local-llm-vram?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026) | [**API 真实月账单计算器**](https://aitoolcn.com/calculators/api-cost?utm_source=github_zh&utm_medium=oss_repo&utm_campaign=llm_benchmarks_2026)
 
-本仓库开源整理了截至 **2026 年 12 月**主流 **45 款国内外闭源旗舰与开放权重模型**的核验数据（JSON + CSV，`CC-BY-4.0` 协议），完整覆盖 **Prompt 缓存读取折扣价、单次超 272K 上下文翻倍加价陷阱、国内免代理直连状态**，以及 `Qwen4-35B-A3B`、`Qwen4-Coder-32B`、`Qwen4-72B`、`DeepSeek V4.1`、`GLM-Z1-32B`、`Gemma 4`、`Llama 4` 的 **Q4 / Q8 / BF16 本地显存占用**。
+本仓库开源整理了截至 **2026 年 12 月**主流 **48 款国内外闭源旗舰与开放权重模型**的核验数据（JSON + CSV，`CC-BY-4.0` 协议），完整覆盖 **Prompt 缓存读取折扣价、单次超 272K 上下文翻倍加价陷阱、国内免代理直连状态**，以及 `Qwen4-35B-A3B`、`Qwen4-Coder-32B`、`Qwen4-72B`、`DeepSeek V4.1`、`GLM-Z1-32B`、`Gemma 4`、`Llama 4` 的 **Q4 / Q8 / BF16 本地显存占用**。
 
 ## 在线交互式算账工具（免登录即开即用）
 
