@@ -2,7 +2,7 @@
   "dataset": "China & Global Frontier + Open-Weight LLM Pricing, VRAM & Benchmark Dataset",
   "source": "AI Tool CN (https://aitoolcn.com)",
   "license": "CC-BY-4.0",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "count": 49,
   "models": [
     {
@@ -1081,11 +1081,11 @@
       "name": "Tencent Hy4.1 Flash",
       "vendor": "Tencent Hunyuan",
       "origin": "CN",
-      "license": "Tencent Hy License 1.0",
+      "license": "Tencent Hy License 1.0 ($50M/100M MAU MaaS)",
       "is_open_weight": true,
       "architecture": "MoE",
       "release_date": "2026-12-24",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "context_window": "1M",
       "context_window_k": 1000,
       "max_output_k": 64,
@@ -1100,10 +1100,10 @@
       "vram_gb": {
         "total_params_b": 220,
         "active_params_b": 12,
-        "q4_k_m": 215,
-        "q8_fp8": null,
-        "bf16_fp16": null,
-        "kv_per_100k_gb": null
+        "q4_k_m": 157,
+        "q8_fp8": 299,
+        "bf16_fp16": 441,
+        "kv_per_100k_gb": 3.2
       },
       "scores": {
         "overall": 9,
